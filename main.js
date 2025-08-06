@@ -62,7 +62,6 @@ const UI_CONSTANTS = {
 let selectedFeature = null;
 let selectedNeighbors = [];
 
-// District-to-features mapping for performance optimization
 const districtToFeaturesMap = new Map();
 
 const pointsSource = new VectorSource({
